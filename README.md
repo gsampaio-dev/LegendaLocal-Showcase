@@ -2,7 +2,7 @@
 
 # Legenda Local
 
-Aplicativo pessoal experimental para Windows, criado para acompanhar transmissões em idiomas estrangeiros que não oferecem legendas traduzidas. A proposta é combinar transcrição, tradução local e apresentação do texto em português brasileiro em uma janela sobreposta.
+Desenvolvi este aplicativo experimental para Windows para acompanhar transmissões em idiomas estrangeiros que não oferecem legendas traduzidas. A proposta é combinar transcrição, tradução local e apresentação do texto em português brasileiro em uma janela sobreposta.
 
 | Estado | Validação local | Demonstração |
 | --- | --- | --- |
@@ -12,7 +12,7 @@ Auditoria local de 26/11/2026, no ambiente de desenvolvimento existente. Os test
 
 ## Motivação
 
-A necessidade surgiu do uso pessoal: acompanhar transmissões ao vivo sem depender da disponibilidade de legendas traduzidas na plataforma. O projeto explora o aproveitamento da transcrição do Windows e a execução de modelos de tradução no próprio computador.
+Comecei este projeto por uma necessidade pessoal: acompanhar transmissões ao vivo sem depender da disponibilidade de legendas traduzidas na plataforma. Exploro o aproveitamento da transcrição do Windows e a execução de modelos de tradução no próprio computador.
 
 ## Interface
 
@@ -20,7 +20,7 @@ A necessidade surgiu do uso pessoal: acompanhar transmissões ao vivo sem depend
 <tr><td align="center"><img src="assets/screenshots/painel.png" alt="Painel de controle" width="310"><br>Painel de controle</td><td align="center"><img src="assets/screenshots/tradutores.png" alt="Seleção de tradutores" width="310"><br>Seleção de tradutores</td></tr>
 </table>
 
-Capturas reais da aplicação. A abertura do painel, a seleção de tradutores e o acionamento do controle de execução foram observados. Nenhum modelo foi comprovadamente carregado para traduzir nesta sessão. Não há vídeo, áudio ou demonstração de tradução ao vivo neste showcase.
+Capturas reais da aplicação. Na validação, verifiquei a abertura do painel, a seleção de tradutores e o acionamento do controle de execução. Ainda não confirmei o carregamento de um modelo para tradução nessa sessão. Não incluí vídeo, áudio ou demonstração de tradução ao vivo.
 
 ## Arquitetura
 
@@ -36,7 +36,7 @@ flowchart TD
     G --> H[Composição e overlay]
 ```
 
-O fluxo acima representa a arquitetura identificada no código, não uma execução integral comprovada nesta sessão. A rota alternativa de captura e transcrição não foi demonstrada.
+O fluxo acima representa a arquitetura identificada no código, não uma execução integral comprovada nesta sessão. Ainda não demonstrei a rota alternativa de captura e transcrição.
 
 ## Decisões de engenharia
 
@@ -53,7 +53,7 @@ O fluxo acima representa a arquitetura identificada no código, não uma execuç
 
 <img src="assets/screenshots/treinamento.png" alt="Histórico de treinamento exibido na aplicação" width="420">
 
-O painel registra uma execução anterior concluída de ajuste por LoRA, com 30 mil pares de textos e 7.500 passos registrados. O relatório técnico também identifica merge, conversão CTranslate2 e etapa de avaliação. Esses registros são evidências históricas, não um treinamento ou avaliação repetidos nesta auditoria. Não é feita alegação de ganho de qualidade da tradução sem uma comparação validada.
+O painel registra uma execução anterior concluída de ajuste por LoRA, com 30 mil pares de textos e 7.500 passos registrados. O relatório técnico também identifica merge, conversão CTranslate2 e etapa de avaliação. Esses registros são históricos; não repeti o treinamento nem a avaliação nesta validação. Ainda não confirmei ganhos de qualidade por meio de uma comparação controlada.
 
 O código prevê NLLB, M2M100, Unicamp e uma variante NLLB PT-BR ajustada localmente. O painel capturado apresenta três opções; a existência de suporte no código não comprova a disponibilidade dos respectivos pesos.
 
@@ -69,7 +69,7 @@ O código prevê NLLB, M2M100, Unicamp e uma variante NLLB PT-BR ajustada localm
 | Rota WASAPI / faster-whisper | Identificada no código, não demonstrada |
 | CUDA e latência de tradução | Não avaliadas nesta sessão |
 
-A execução dos testes ocorreu no ambiente local já configurado, com AMD Ryzen 5 5500U e gráficos integrados. Algumas suítes dependem de dados e fixtures não incluídos no repositório. Não se garante reprodução da contagem em uma instalação limpa. O ambiente atual não dispõe da GPU utilizada anteriormente para o desenvolvimento.
+A execução dos testes ocorreu no ambiente local já configurado, com AMD Ryzen 5 5500U e gráficos integrados. Algumas suítes dependem de dados e fixtures não incluídos no repositório. Ainda não confirmei a reprodução dessa contagem em uma instalação limpa. O ambiente atual não dispõe da GPU utilizada anteriormente para o desenvolvimento.
 
 [Relatório de testes](docs/TESTES.md)
 
@@ -85,6 +85,6 @@ O projeto permanece experimental. A portabilidade precisa ser aprimorada, alguns
 
 ---
 
-**Sobre este repositório:** showcase independente de um projeto pessoal em desenvolvimento. Código-fonte, pesos de modelos, datasets, gravações e informações privadas não são distribuídos. Não há declaração de disponibilidade comercial nem de desempenho em tempo real validado.
+**Sobre este repositório:** compartilho a documentação de um projeto pessoal em desenvolvimento. Mantenho o código-fonte, os pesos dos modelos, os datasets, as gravações e as informações privadas fora do showcase. Ainda não disponibilizo o aplicativo comercialmente nem validei seu desempenho em tempo real.
 
 Desenvolvido por [Guilherme Sampaio](https://github.com/gsampaio-dev).
