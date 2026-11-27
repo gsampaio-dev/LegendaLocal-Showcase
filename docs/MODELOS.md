@@ -6,4 +6,4 @@ O estado local de treinamento registra uma execução NLLB PT-BR concluída, com
 
 O cartão oficial do [NLLB-200 distilled 600M](https://huggingface.co/facebook/nllb-200-distilled-600M) indica licença CC BY-NC 4.0 e finalidade de pesquisa. A [página oficial do M2M100 418M](https://huggingface.co/facebook/m2m100_418M) indica MIT. A licença dos artefatos convertidos, da variante ajustada, dos dados de treinamento e do modelo Unicamp precisa de verificação específica antes de redistribuição ou uso comercial.
 
-Nenhum peso, dataset ou componente de terceiros é distribuído neste pacote. Não há declaração de licença comercial para o projeto ou para os modelos.
+Não distribuo pesos, datasets ou componentes de terceiros neste pacote. Ainda preciso revisar as licenças do projeto e dos modelos antes de qualquer uso comercial.
